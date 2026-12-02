@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tri ân Warren Buffett (1930–2026) — The Oracle of Omaha</title>
+<meta name="description" content="Trang tưởng niệm Warren Buffett (1930–2026): dòng thời gian một đời người, lãi kép Berkshire Hathaway, những bài học đầu tư, câu nói bất hủ và sổ lưu niệm tri ân.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#17130c; --ink-soft:#3d362a; --paper:#f6f1e6; --paper-2:#efe7d6;
+    --gold:#a8852f; --gold-soft:#c9a959; --line:#d8cdb4; --dark:#100d09; --dark-2:#1a1610;
+    --muted:#6f6450;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:300;line-height:1.75;font-size:17px}
+  h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  a{color:var(--gold)}
+  /* ---------- HERO ---------- */
+  .hero{background:var(--dark);color:#efe8d8;text-align:center;padding:110px 24px 90px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:1px;height:64px;background:linear-gradient(var(--gold),transparent)}
+  .hero .kicker{letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold-soft);font-weight:500}
+  .hero h1{font-size:clamp(44px,8vw,88px);font-weight:900;line-height:1.05;margin:22px 0 6px}
+  .hero .years{font-family:"Playfair Display",serif;font-size:clamp(22px,3.4vw,34px);color:#cbbd97;letter-spacing:.14em}
+  .hero .epitaph{max-width:640px;margin:30px auto 0;font-size:19px;color:#d9d0ba;font-style:italic}
+  .hero .oracle{margin-top:14px;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:#9a8f74}
+  .candle-zone{margin-top:52px}
+  .flame{width:16px;height:16px;margin:0 auto;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 78%,#fff6d8 0 18%,#ffd76a 42%,#f59d23 74%,rgba(245,157,35,0) 76%);opacity:.16;transform:scale(.72);transition:all .8s ease}
+  .candle-zone.lit .flame{opacity:1;transform:scale(1);box-shadow:0 0 34px 12px rgba(255,183,64,.45);animation:flick 2.6s ease-in-out infinite}
+  @keyframes flick{0%,100%{transform:scale(1) rotate(-1.4deg)}50%{transform:scale(1.07) rotate(1.4deg)}}
+  .candle-stick{width:3px;height:44px;background:linear-gradient(#e8dfc8,#b7ab8c);margin:2px auto 0;border-radius:2px}
+  #candleBtn{margin-top:22px;background:transparent;color:#efe8d8;border:1px solid var(--gold);padding:13px 30px;font:inherit;font-size:15px;letter-spacing:.06em;cursor:pointer;border-radius:2px;transition:all .25s}
+  #candleBtn:hover{background:var(--gold);color:#14100a}
+  #candleMsg{margin-top:14px;font-size:14px;color:#bdb193;min-height:22px}
+  /* ---------- SECTIONS ---------- */
+  section{padding:84px 0}
+  .sec-head{text-align:center;margin-bottom:48px}
+  .sec-head .kicker{letter-spacing:.38em;text-transform:uppercase;font-size:12px;color:var(--gold);font-weight:600}
+  .sec-head h2{font-size:clamp(30px,4.6vw,44px);font-weight:700;margin-top:10px}
+  .sec-head p{color:var(--muted);max-width:620px;margin:12px auto 0}
+  .rule{width:64px;height:1px;background:var(--gold);margin:20px auto 0}
+  /* farewell */
+  .farewell{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .farewell blockquote{font-family:"Playfair Display",serif;font-size:clamp(21px,3vw,27px);font-style:italic;text-align:center;max-width:780px;margin:0 auto;color:var(--ink-soft);line-height:1.6}
+  .farewell .who{text-align:center;margin-top:20px;color:var(--muted);font-size:15px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .stat{background:var(--paper);padding:34px 22px;text-align:center}
+  .stat .num{font-family:"Playfair Display",serif;font-size:40px;font-weight:700;color:var(--ink)}
+  .stat .lbl{color:var(--muted);font-size:14.5px;margin-top:6px}
+  /* timeline */
+  .timeline{position:relative;max-width:820px;margin:0 auto}
+  .timeline::before{content:"";position:absolute;left:19px;top:6px;bottom:6px;width:1px;background:var(--line)}
+  .tl-item{position:relative;padding:0 0 40px 64px}
+  .tl-item::before{content:"";position:absolute;left:13px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--gold)}
+  .tl-year{font-family:"Playfair Display",serif;font-size:24px;font-weight:700;color:var(--gold)}
+  .tl-item h3{font-size:20px;margin:2px 0 4px}
+  .tl-item p{color:var(--ink-soft)}
+  /* compound */
+  .compound{background:var(--dark);color:#ece4d0}
+  .compound .sec-head h2{color:#f2ead6}
+  .compound .sec-head p{color:#a99e83}
+  .bars{max-width:760px;margin:0 auto}
+  .bar-row{margin-bottom:30px}
+  .bar-row .bar-lbl{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px;gap:12px;flex-wrap:wrap}
+  .bar-row .bar-lbl b{font-family:"Playfair Display",serif;font-size:19px}
+  .track{height:30px;background:#2a251b;border-radius:2px;overflow:hidden}
+  .fill{height:100%;background:linear-gradient(90deg,#8a6d24,var(--gold-soft));width:0;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+  .fill.sp{background:linear-gradient(90deg,#4c4636,#7d7460)}
+  .compound .note{text-align:center;color:#a99e83;font-size:14.5px;max-width:640px;margin:8px auto 0}
+  /* lessons */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{border:1px solid var(--line);background:#fbf8f1;padding:30px 28px;border-radius:3px}
+  .card .no{font-family:"Playfair Display",serif;color:var(--gold);font-size:15px;letter-spacing:.24em}
+  .card h3{font-size:21px;margin:8px 0 8px}
+  .card p{color:var(--ink-soft);font-size:16px}
+  /* friendship */
+  .friend{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .friend .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  @media(max-width:760px){.friend .cols{grid-template-columns:1fr}}
+  .friend h3{font-size:26px;margin-bottom:12px}
+  .friend p{color:var(--ink-soft);margin-bottom:14px}
+  /* quotes */
+  .quote{max-width:780px;margin:0 auto 44px;text-align:center}
+  .quote .en{font-family:"Playfair Display",serif;font-size:clamp(22px,3.2vw,30px);font-style:italic;line-height:1.45}
+  .quote .vi{color:var(--muted);margin-top:8px;font-size:16.5px}
+  .quote::after{content:"· · ·";display:block;color:var(--gold);margin-top:22px;letter-spacing:.5em}
+  .quote:last-child::after{display:none}
+  /* guestbook */
+  .guest{background:var(--dark);color:#ece4d0}
+  .guest .sec-head h2{color:#f2ead6}.guest .sec-head p{color:#a99e83}
+  .guest form{max-width:560px;margin:0 auto 46px;display:grid;gap:14px}
+  .guest input,.guest textarea{background:#1d1912;border:1px solid #3a3425;color:#f0e9d8;padding:13px 16px;font:inherit;font-size:15.5px;border-radius:2px;width:100%}
+  .guest textarea{min-height:110px;resize:vertical}
+  .guest button{background:var(--gold);color:#14100a;border:0;padding:14px;font:inherit;font-weight:600;letter-spacing:.05em;cursor:pointer;border-radius:2px}
+  .guest button:hover{background:var(--gold-soft)}
+  .entries{max-width:680px;margin:0 auto;display:grid;gap:16px}
+  .entry{border:1px solid #3a3425;background:#171410;padding:20px 22px;border-radius:3px}
+  .entry .nm{font-family:"Playfair Display",serif;font-size:18px;color:var(--gold-soft)}
+  .entry .tx{color:#ddd3ba;margin-top:4px;white-space:pre-wrap}
+  .entry .dt{color:#7d7460;font-size:13px;margin-top:8px}
+  .empty-note{text-align:center;color:#8d8268}
+  footer{padding:56px 24px 70px;text-align:center;color:var(--muted);font-size:14.5px}
+  footer .src{max-width:760px;margin:14px auto 0;line-height:1.9}
+  footer .big{font-family:"Playfair Display",serif;font-size:22px;color:var(--ink);font-style:italic}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">In Memoriam</div>
+  <h1>Warren Buffett</h1>
+  <div class="years">1930 — 2026</div>
+  <p class="epitaph">“Someone's sitting in the shade today because someone planted a tree a long time ago.”</p>
+  <div class="oracle">The Oracle of Omaha</div>
+  <div class="candle-zone" id="candleZone">
+    <div class="flame"></div>
+    <div class="candle-stick"></div>
+    <button id="candleBtn" type="button">Thắp một ngọn nến tưởng niệm</button>
+    <div id="candleMsg"></div>
+  </div>
+</header>
+
+<section class="farewell">
+  <div class="wrap">
+    <blockquote>“Berkshire Hathaway và gia đình Buffett vô cùng thương tiếc báo tin: Warren E. Buffett đã ra đi thanh thản vào thứ Ba, ngày 1 tháng 12 năm 2026, hưởng thọ 96 tuổi.”</blockquote>
+    <p class="who">— Thông cáo của Berkshire Hathaway, được Reuters, CNN và Wall Street Journal đăng tải ngày 1–2/12/2026.<br>Ông đã trao chức CEO cho Greg Abel từ đầu năm 2026 và chức Chủ tịch cho con trai Howard Buffett vào tháng 9/2026 — ra đi khi công ty đã ở trong “những bàn tay xuất sắc”, như lời ông nói.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Một đời người qua những con số</div>
+      <h2>Huyền thoại bằng số liệu</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">96</div><div class="lbl">năm cuộc đời, sinh và mất tại Omaha, Nebraska</div></div>
+      <div class="stat"><div class="num">60</div><div class="lbl">năm dẫn dắt Berkshire Hathaway (1965–2025)</div></div>
+      <div class="stat"><div class="num">$1,2 nghìn tỷ</div><div class="lbl">giá trị đế chế Berkshire khi ông rời đi</div></div>
+      <div class="stat"><div class="num">$72 tỷ+</div><div class="lbl">đã cho đi làm từ thiện trong đời (Forbes)</div></div>
+      <div class="stat"><div class="num">&gt;99%</div><div class="lbl">tài sản ông cam kết hiến tặng cho xã hội</div></div>
+      <div class="stat"><div class="num">$31.500</div><div class="lbl">căn nhà mua năm 1958 — nơi ông sống suốt 68 năm</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">1930 — 2026</div>
+      <h2>Dòng thời gian một đời người</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-year">1930</div><h3>Cậu bé Omaha</h3><p>Warren Edward Buffett sinh ngày 30/8/1930 tại Omaha, Nebraska, giữa lòng Đại Suy Thoái — con trai của nghị sĩ Howard Buffett.</p></div>
+      <div class="tl-item"><div class="tl-year">1942</div><h3>Cổ phiếu đầu tiên ở tuổi 11</h3><p>Mua 3 cổ phiếu Cities Service Preferred với giá 38 USD/cổ phiếu bằng tiền dành dụm — bài học đầu tiên về kiên nhẫn bắt đầu.</p></div>
+      <div class="tl-item"><div class="tl-year">1951</div><h3>Học trò của Benjamin Graham</h3><p>Tốt nghiệp Columbia Business School, nơi ông là sinh viên duy nhất từng được Benjamin Graham — cha đẻ của đầu tư giá trị — chấm điểm A+.</p></div>
+      <div class="tl-item"><div class="tl-year">1956</div><h3>Buffett Partnership</h3><p>Thành lập công ty hợp danh đầu tư với 105.100 USD — trong đó chỉ 100 USD là tiền của ông. 13 năm sau, quỹ tăng trưởng gấp hơn 30 lần.</p></div>
+      <div class="tl-item"><div class="tl-year">1958</div><h3>Căn nhà 31.500 USD</h3><p>Mua ngôi nhà ở Omaha với giá 31.500 USD và sống ở đó đến cuối đời — biểu tượng của sự giản dị dù sở hữu hàng trăm tỷ đô.</p></div>
+      <div class="tl-item"><div class="tl-year">1965</div><h3>Nắm quyền Berkshire Hathaway</h3><p>Tiếp quản một công ty dệt may đang chết dần — và biến nó thành tập đoàn đầu tư vĩ đại nhất lịch sử.</p></div>
+      <div class="tl-item"><div class="tl-year">1972</div><h3>See's Candies — bài học bước ngoặt</h3><p>Bỏ 25 triệu USD mua See's Candies theo lời khuyên của Charlie Munger: thay vì “doanh nghiệp tầm thường giá rẻ”, hãy mua “doanh nghiệp tuyệt vời giá hợp lý”.</p></div>
+      <div class="tl-item"><div class="tl-year">1988</div><h3>Một tỷ đô vào Coca-Cola</h3><p>Rót khoảng 1,3 tỷ USD vào Coca-Cola — thương hiệu ông uống mỗi ngày — và giữ suốt hơn ba thập kỷ.</p></div>
+      <div class="tl-item"><div class="tl-year">2006</div><h3>Cho đi gần như tất cả</h3><p>Tuyên bố hiến tặng phần lớn cổ phần Berkshire cho các quỹ từ thiện, đứng đầu là quỹ của Bill &amp; Melinda Gates — cam kết từ thiện lớn nhất lịch sử khi đó.</p></div>
+      <div class="tl-item"><div class="tl-year">2010</div><h3>The Giving Pledge</h3><p>Cùng Bill Gates sáng lập “Cam kết Cho đi”, kêu gọi các tỷ phú hiến tặng đa số tài sản — hàng trăm người giàu nhất thế giới đã ký theo.</p></div>
+      <div class="tl-item"><div class="tl-year">2016</div><h3>Đặt cược vào Apple</h3><p>Bắt đầu mua cổ phiếu Apple — khoản đầu tư từng bị hoài nghi vì ông “không hiểu công nghệ”, sau trở thành vị thế lớn nhất và sinh lời nhất của Berkshire.</p></div>
+      <div class="tl-item"><div class="tl-year">2023</div><h3>Vĩnh biệt Charlie Munger</h3><p>Ngày 28/11/2023, Charlie Munger — cộng sự và người bạn hơn 60 năm — qua đời ở tuổi 99. Buffett gọi ông là “kiến trúc sư của Berkshire”.</p></div>
+      <div class="tl-item"><div class="tl-year">2026</div><h3>Trao lại ngọn đuốc</h3><p>Greg Abel tiếp quản chức CEO từ 1/1/2026; tháng 9/2026, ông rời ghế Chủ tịch cho con trai Howard Buffett và trở thành Chairman Emeritus.</p></div>
+      <div class="tl-item"><div class="tl-year">1/12/2026</div><h3>Ra đi thanh thản</h3><p>Warren Buffett qua đời tại Omaha, hưởng thọ 96 tuổi — khép lại sự nghiệp đầu tư vĩ đại nhất mọi thời đại, để lại di sản là những lá thư, những bài học và một tấm gương sống.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="compound">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Sức mạnh của lãi kép</div>
+      <h2>100 USD sau 60 năm</h2>
+      <p>Nếu bạn đầu tư 100 USD vào năm 1965 và chỉ… ngồi yên. Đây là minh chứng hùng hồn nhất cho triết lý của ông: thời gian trong thị trường quan trọng hơn canh thời điểm thị trường.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="bars">
+      <div class="bar-row">
+        <div class="bar-lbl"><span>Berkshire Hathaway (Buffett điều hành)</span><b>$6.088.896</b></div>
+        <div class="track"><div class="fill" data-w="100"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-lbl"><span>S&amp;P 500 (trung bình thị trường)</span><b>≈ $39.154</b></div>
+        <div class="track"><div class="fill sp" data-w="4"></div></div>
+      </div>
+    </div>
+    <p class="note">Số liệu theo Báo cáo thường niên Berkshire Hathaway: giá trị thị trường mỗi cổ phiếu tăng 5.502.284% giai đoạn 1964–2024 (S&amp;P 500: 39.054%), đạt mức tăng trưởng kép khoảng 19,9%/năm trong 60 năm — và tiếp tục tăng trong năm cuối đời ông, 2025.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Di sản trí tuệ</div>
+      <h2>Sáu bài học để đời</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="no">BÀI HỌC I</div><h3>Vòng tròn năng lực</h3><p>“Điều quan trọng không phải vòng tròn lớn đến đâu, mà là bạn ở yên trong vòng tròn của mình.” Chỉ đầu tư vào thứ mình thực sự hiểu — và thành thật về ranh giới của nó.</p></div>
+      <div class="card"><div class="no">BÀI HỌC II</div><h3>Con hào kinh tế</h3><p>Tìm doanh nghiệp có “con hào” bảo vệ lâu dài: thương hiệu, chi phí thấp, hiệu ứng mạng lưới — thứ khiến đối thủ không thể sao chép trong 10–20 năm.</p></div>
+      <div class="card"><div class="no">BÀI HỌC III</div><h3>Lãi kép cần thời gian</h3><p>Ông tạo ra phần lớn tài sản sau tuổi 50. Lãi kép là kỳ quan thứ tám — và nguyên liệu của nó là thời gian cùng sự kiên nhẫn không lay chuyển.</p></div>
+      <div class="card"><div class="no">BÀI HỌC IV</div><h3>Giá trị, không phải giá cả</h3><p>“Mua một doanh nghiệp tuyệt vời với giá hợp lý tốt hơn nhiều so với mua một doanh nghiệp tầm thường với giá rẻ.” Thị trường ngắn hạn là máy bỏ phiếu, dài hạn là cái cân.</p></div>
+      <div class="card"><div class="no">BÀI HỌC V</div><h3>Danh tiếng là tài sản</h3><p>“Mất 20 năm để xây dựng danh tiếng và 5 phút để hủy hoại nó.” Berkshire thà mất tiền còn hơn mất uy tín — và đó là lý do đối tác tin ông chỉ bằng một cái bắt tay.</p></div>
+      <div class="card"><div class="no">BÀI HỌC VI</div><h3>Đầu tư vào chính mình</h3><p>“Khoản đầu tư quan trọng nhất là đầu tư vào bản thân.” Ông đọc 500 trang mỗi ngày đến cuối đời, sống trong căn nhà cũ, ăn sáng ở McDonald's — giàu có nhưng không để tiền bạc điều khiển mình.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="friend">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Warren &amp; Charlie</h3>
+        <p>Tình bạn và cộng sự hơn 60 năm giữa Warren Buffett và Charlie Munger là một trong những mối quan hệ vĩ đại nhất lịch sử kinh doanh. Gặp nhau năm 1959 tại Omaha, hai người nói chuyện điện thoại hàng giờ mỗi ngày, bất đồng hiếm khi — và khi bất đồng, Munger thường đúng.</p>
+        <p>Buffett nói: “Charlie là kiến trúc sư của Berkshire. Tôi chỉ là tổng thầu.” Chính Munger đã kéo ông khỏi thói quen mua “mẩu xì gà rẻ tiền” để hướng tới những doanh nghiệp tuyệt vời.</p>
+      </div>
+      <div>
+        <h3>“Ông ấy là một phần của tôi”</h3>
+        <p>Khi Munger qua đời tháng 11/2023 ở tuổi 99, Buffett mất đi người bạn duy nhất có thể nói với ông: “Warren, anh đang làm điều ngu ngốc đấy” — và ông sẽ nghe theo.</p>
+        <p>Giờ đây, hai người bạn già đã gặp lại nhau. Berkshire còn lại Greg Abel, Howard Buffett và một nền văn hóa mà cả hai đã mất cả đời để xây: trung thực, kiên nhẫn và tử tế.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Lời ông để lại</div>
+      <h2>Những câu nói bất hủ</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="quote"><div class="en">“Price is what you pay. Value is what you get.”</div><div class="vi">Giá là thứ bạn trả. Giá trị mới là thứ bạn nhận được.</div></div>
+    <div class="quote"><div class="en">“Be fearful when others are greedy, and greedy when others are fearful.”</div><div class="vi">Hãy sợ hãi khi người khác tham lam, và tham lam khi người khác sợ hãi.</div></div>
+    <div class="quote"><div class="en">“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.”</div><div class="vi">Nguyên tắc số 1: Đừng bao giờ để mất tiền. Nguyên tắc số 2: Đừng bao giờ quên nguyên tắc số 1.</div></div>
+    <div class="quote"><div class="en">“It takes 20 years to build a reputation and five minutes to ruin it.”</div><div class="vi">Mất 20 năm để xây dựng danh tiếng và 5 phút để hủy hoại nó.</div></div>
+    <div class="quote"><div class="en">“Someone's sitting in the shade today because someone planted a tree a long time ago.”</div><div class="vi">Hôm nay có người được ngồi dưới bóng mát, vì từ rất lâu rồi có người đã trồng một cái cây.</div></div>
+    <div class="quote"><div class="en">“The most important investment you can make is in yourself.”</div><div class="vi">Khoản đầu tư quan trọng nhất bạn có thể làm là đầu tư vào chính mình.</div></div>
+    <div class="quote"><div class="en">“If you don't find a way to make money while you sleep, you will work until you die.”</div><div class="vi">Nếu bạn không tìm được cách kiếm tiền ngay cả khi đang ngủ, bạn sẽ phải làm việc cho đến chết.</div></div>
+  </div>
+</section>
+
+<section class="guest">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Sổ lưu niệm</div>
+      <h2>Viết lời tri ân của bạn</h2>
+      <p>Lời tri ân được lưu ngay trên trình duyệt này để mỗi lần quay lại, bạn vẫn thấy ngọn nến và những dòng mình đã viết cho ông.</p>
+      <div class="rule"></div>
+    </div>
+    <form id="guestForm">
+      <input id="gName" type="text" maxlength="60" placeholder="Tên của bạn" required>
+      <textarea id="gText" maxlength="600" placeholder="Điều bạn muốn nói với ông…" required></textarea>
+      <button type="submit">Ghi vào sổ tưởng niệm</button>
+    </form>
+    <div class="entries" id="entries"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="big">“Tell me where I'm going to die so I never go there.” — ông sẽ còn sống mãi trong những bài học này.</div>
+  <p class="src">Rest in peace, Warren Edward Buffett · 30/8/1930 – 1/12/2026 · Omaha, Nebraska.<br>
+  Nguồn tham khảo: Reuters, CNN, Wall Street Journal, Forbes, Encyclopaedia Britannica, Visual Capitalist, Báo cáo thường niên Berkshire Hathaway. Trang tưởng niệm phi thương mại, do một người hâm mộ dựng nên để tri ân.</p>
+</footer>
+
+<script>
+(function(){
+  // ---- Candle (persisted per visitor) ----
+  var zone=document.getElementById('candleZone'),btn=document.getElementById('candleBtn'),msg=document.getElementById('candleMsg');
+  function renderCandle(){
+    if(localStorage.getItem('wb_candle')==='1'){
+      zone.classList.add('lit');btn.textContent='Ngọn nến của bạn đang cháy';
+      msg.textContent='Bạn đã thắp nến tưởng niệm ông. Cảm ơn bạn.';
+    }
+  }
+  btn.addEventListener('click',function(){
+    localStorage.setItem('wb_candle','1');renderCandle();
+  });
+  renderCandle();
+  // ---- Compound bars animate on view ----
+  var fills=document.querySelectorAll('.fill');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.width=e.target.dataset.w+'%';io.unobserve(e.target);}})},{threshold:.35});
+    fills.forEach(function(f){io.observe(f)});
+  } else { fills.forEach(function(f){f.style.width=f.dataset.w+'%'}); }
+  // ---- Guestbook (localStorage) ----
+  var KEY='wb_tributes',entriesEl=document.getElementById('entries'),form=document.getElementById('guestForm');
+  function load(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+  function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function render(){
+    var list=load();
+    if(!list.length){entriesEl.innerHTML='<p class="empty-note">Sổ còn trống — hãy là người viết dòng tri ân đầu tiên.</p>';return;}
+    entriesEl.innerHTML=list.map(function(t){
+      return '<div class="entry"><div class="nm">'+esc(t.name)+'</div><div class="tx">'+esc(t.text)+'</div><div class="dt">'+esc(t.date)+'</div></div>';
+    }).join('');
+  }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('gName').value.trim(),text=document.getElementById('gText').value.trim();
+    if(!name||!text)return;
+    var list=load();
+    list.unshift({name:name,text:text,date:new Date().toLocaleString('vi-VN')});
+    localStorage.setItem(KEY,JSON.stringify(list.slice(0,100)));
+    form.reset();render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
