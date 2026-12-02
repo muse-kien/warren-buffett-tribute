@@ -1,0 +1,295 @@
+########## 01-seo-meta.md
+SCORE & TOP 3 ACTIONS
+==================================================
+
+SCORE: 4/10
+(Good core intent and readable initial og:title/og:description, but penalized by a relative og:image URL that breaks social previews, missing og:url and canonical tags, zero Twitter card tags, missing image dimensions/alt, and over-length SERP title and meta description.)
+
+TOP 3 ACTIONS (RANKED):
+1. Fix og:image to the absolute HTTPS URL and add og:image:width (798), og:image:height (1153), og:image:type, og:image:alt, og:url, and <link rel="canonical"> so social crawlers actually display the portrait and stop fragmenting URLs.
+2. Add the missing Twitter/X card meta tags (using twitter:card="summary" for the current 798x1153 portrait, or "summary_large_image" paired with a new 1200x630 landscape social card image).
+3. Tighten <title> from 69 to 53 characters and <meta name="description"> from 192 to 151 characters (while tuning og:description to 126 characters) so Google Search and social previews render intact without mid-sentence truncation.
+
+########## 02-seo-structured-data.md
+5. RATING & RANKED TOP 3 ACTIONS
+======================================================================
+
+SCORE: 2/10
+(Solid <title> and <meta name="description"> are present, but structured data is completely absent, canonical/absolute OG image grounding is missing, and semantic HTML landmarks/dates are underused.)
+
+TOP 3 ACTIONS (RANKED):
+1. Paste the WebSite + WebPage + Person + Organization + ImageObject JSON-LD @graph into <head> and validate it in Schema Markup Validator and Google Rich Results Test.
+2. Add <link rel="canonical">, og:url, and replace relative og:image ("assets/buffett-portrait.jpg") with the absolute HTTPS URL (plus width/height/alt and Twitter Card tags) so social scrapers and JSON-LD @ids resolve identically.
+3. Add robots.txt + sitemap.xml at the GitHub Pages root and upgrade body semantics (<main>, <time datetime="..."> on timeline dates, width="798" height="1153" and CC BY 2.0 license link on the portrait) to align HTML signals with the structured data graph.
+
+########## 03-seo-headings-semantics.md
+TOP 3 ACTIONS (RANKED):
+1. Fix Landmarks & Heading Hierarchy: Wrap all 10 <section> blocks in <main id="main-content"> (keeping sticky <nav aria-label="Primary navigation"> directly under <body> and <header class="hero"> as the banner), add the missing <h2> in <section class="friend"> and an .sr-only <h2> in <section class="farewell">, add id + aria-labelledby to every <section>, and convert #quotes and #life from <div>s to <blockquote> and <ol><li><time>.
+2. Upgrade Heading, Meta & Nav Keyword Coverage: Enrich <h1> with "(1930–2026) — Memorial Tribute, Quotes & Shareholder Letters", rewrite the generic <h2>s to include "Warren Buffett", "Berkshire Hathaway", "Quotes", "Letters", and "Memorial Guestbook", promote letter card years to <h3>, and surface "Quotes" and "Shareholder Letters" in <title>, <meta name="description">, and <nav>.
+3. Add Complete Technical SEO & Schema Markup: Add <link rel="canonical">, absolute og:image + Twitter metadata, explicit width="798" height="1153" and fetchpriority="high" on the hero portrait <img>, a ProfilePage + Person JSON-LD block, progressive-enhancement CSS for .reveal, and root robots.txt + sitemap.xml on GitHub Pages.
+
+########## 04-seo-technical.md
+TOP 3 ACTIONS (Ranked):
+1. Add <link rel="canonical" href="https://muse-kien.github.io/warren-buffett-tribute/">, <meta property="og:url" ...>, absolute og:image URL with dimensions, and max-image-preview:large in <head> of index.html to consolidate URL equity and fix social/search crawling.
+2. Commit sitemap.xml to the warren-buffett-tribute repo root, deploy robots.txt to the user-site origin root (muse-kien/muse-kien.github.io/robots.txt), and submit sitemap.xml directly in Google Search Console + Bing Webmaster Tools.
+3. Fix progressive-enhancement visibility and document semantics in index.html: gate .reveal{opacity:0} behind a head <script> check (.js-io) so crawlers never see hidden body text, wrap primary content in <main>, fix the missing <h2> in <section class="friend">, add width="798" height="1153" to the hero <img>, and replace the data: URI favicon with a static file URL.
+
+########## 05-seo-content.md
+TOP 3 ACTIONS (RANKED)
+1. Capture missing post-death search intents with dedicated, keyword-rich sections and metadata: rewrite <title>, <meta name="description">, og:* (with absolute og:image), and <link rel="canonical">; convert .farewell into a structured #obituary section (with <h2>, survivors, cause/memorial status, and mailto link); add a #net-worth & Charitable Estate/Will section (separating personal net worth from Berkshire's $1.2T cap); and add a #successor section detailing Greg Abel, Howard Buffett, and Berkshire's continuity.
+2. Fix heading hierarchy, keyword targeting, and factual E-E-A-T defects: place target entities ("Warren Buffett", "Obituary", "Net Worth", "Quotes", "Shareholder Letters", "Succession") into every <h2>; add the missing <h2> to .friend; remove the misattributed "make money while you sleep" quote and add verified citations + <figure>/<blockquote>/<cite> markup across #quotes; and reconcile the 1964–2025 vs. 1964–2024 Berkshire/S&P 500 compounding figures.
+3. Add indexable long-tail content and entity markup: insert a concise #faq section answering top post-death questions, enrich #letters with native <details> key-takeaway digests plus a link to berkshirehathaway.com/letters/letters.html, and embed Person + FAQPage JSON-LD matching the visible page content.
+
+########## 06-performance.md
+TOP 3 ACTIONS (RANKED)
+1. Optimize and properly size assets/buffett-portrait.jpg: generate 300w/600w AVIF + WebP + optimized JPEG inside <picture>, add width="798" height="1153", and preload/prioritize with fetchpriority="high" (cuts image payload by ~83-92% / ~285-315 KB, cuts total page weight by ~76-84%, speeds up LCP, and prevents CLS).
+2. Unblock rendering and trim Google Fonts: load the Google Fonts stylesheet asynchronously (or self-host Latin WOFF2 subsets), drop unused Playfair Display italic 600, and consolidate Be Vietnam Pro from 4 weights to 2 (removes external CSS from the critical path for faster FCP/LCP and eliminates 3 unnecessary font variant declarations).
+3. Fix the no-JS fallback and compositor animations: gate .reveal{opacity:0} and .fill{transform:scaleX(0)} behind a <head> .js class with <noscript> + prefers-reduced-motion support, and animate .fill via transform:scaleX() instead of width (restores 100% content visibility without JS and eliminates layout thrashing during bar animations).
+
+########## 07-accessibility.md
+SCORE & TOP 3 ACTIONS
+======================================================================
+
+SCORE: 5/10
+
+TOP 3 ACTIONS (RANKED):
+1. Fix gold-on-ivory and button/input contrast: introduce --gold-ink (#785c18) for light-background text and .guest button (raising contrast from 2.82-3.46:1 to 5.11-6.28:1), keep --gold-soft (#c9a959) on dark section kickers, and darken input borders from #d8cdb4 to #8c7e62 (3.53-3.92:1).
+2. Wire up semantic labels and ARIA across interactive widgets: add explicit for/id <label>s, <output> separation, aria-valuetext, and aria-live="polite" on the 3 calculator sliders; add <label>s + autocomplete="name" + live status on the guestbook form; and add aria-pressed + role="status"/aria-live="polite" on the candle button/message.
+3. Implement keyboard ergonomics and reduced-motion safety: add high-contrast :focus-visible outlines, a skip link + <main> landmark, scroll-margin-top on anchored sections, min(100%, ...) grid widths to stop 320px overflow, and full @media (prefers-reduced-motion: reduce) handling (removing .reveal from .calc).
+
+########## 08-mobile-ux.md
+TOP 3 ACTIONS (RANKED)
+1. Fix sticky <nav> wrapping, tap targets, and scroll-margin-top: stop 7 links from stacking into a ~160px sticky block by switching mobile nav to a 44px-tall horizontal scroll strip and adding scroll-margin-top to anchored IDs so section titles (especially #life) are never hidden behind the bar.
+2. Fix .hero double horizontal padding, portrait centering, and CLS: remove horizontal padding from .hero, size .portrait with min(300px,100%) (and min(230px,64vw) on mobile), add width="798" height="1153" on <img>, tighten mobile hero spacing so <h1> and #candleBtn sit cleanly in view, and set min-height:44px on #candleMsg.
+3. Make .calc, .cards, .timeline, and .guest mobile-safe at 320-360px: cut .calc mobile padding, scale #calcOut safely for 14-digit results, add for="..." labels + 28px custom range thumbs + coarser step="500", fix .cards with minmax(min(100%,300px),1fr), tighten .timeline left padding to 34px on mobile, and bump .guest input/textarea font-size to 16px to prevent iOS auto-zoom.
+
+########## 09-visual-hierarchy.md
+TOP 3 ACTIONS (RANKED)
+1. Refactor CSS around a strict token layer and 4/8px scale: eliminate the 20+ hardcoded hex colors, fix WCAG contrast on --gold (#866518 on light surfaces, --gold-soft on dark), load Playfair Display 400 + Be Vietnam Pro 400, reset display line-heights, and unify the 5 conflicting h3 sizes.
+2. Repair broken grids and mobile hero geometry: convert .letters .lgrid to 4->2->1 and .stats to 3->2->1 so zero cards orphan; remove .hero's duplicate horizontal padding, add width="798" height="1153" on the portrait, add scroll-margin-top:64px for sticky nav offsets, and align .guest form and .entries to 640px.
+3. Strip AI-slop details and elevate interactive craft: replace the 4 emoji icons and candle favicon with bespoke SVG line marks, replace the 3px-stick candle with a proportional SVG taper + ambient hero glow on light-up, and replace the distorted 4% S&P bar with an accurate SVG compounding curve.
+
+########## 10-typography.md
+TOP 3 ACTIONS (ranked):
+1. Fix the font weight mapping and fallback stack: load Playfair Display 0,400 and 1,400 (drop unused 1,600), switch body from Be Vietnam Pro 300 to 400 (and guestbook inputs to 400), unify "Playfair Display",Georgia,serif via :root custom properties, and set explicit line-height (1.15-1.45) on headings, stats, epitaph, and footer quote.
+2. Add font-variant-numeric: lining-nums tabular-nums across .hero .years, .stat .num, .tl-year, .bar-row .bar-lbl b, .calc, .letters .lyr, and .entry .dt to eliminate slider-drag jitter in the calculator and level out numerals beside currency and percentage glyphs.
+3. Tighten kicker tracking (.24em-.26em with matching padding-left centering compensation), constrain wide small-text measures (.farewell .who, .compound .note, .calc .sub, .timeline, footer .src) to 54ch-64ch, and standardize typography in quotes (typographic ’ apostrophes throughout, en-dashes on year ranges, semantic <blockquote> in #quotes, and text-wrap: balance).
+
+########## 11-color-contrast.md
+TOP 3 ACTIONS (RANKED):
+1. Introduce --gold-ink (#7c5e16) / --gold-ink-hover (#6b5012) in :root and swap light-surface gold text, links, .card .no, .entry .nm, and .guest button to it (fixes all 2.82:1–4.32:1 text and CTA AA failures at once).
+2. Explicitly scope .compound .sec-head .kicker and .letters .sec-head .kicker to var(--gold-soft), and consolidate all 13+ hardcoded dark hexes + unused --dark-2 into clean semantic :root tokens (raising --muted to #635946 and .portrait figcaption to #a99e83).
+3. Fix WCAG 1.4.11 non-text contrast and focus visibility: add --line-strong (#8d8169) and styled ::placeholder on .guest input/textarea, brighten .fill.sp to linear-gradient(90deg,#7a715d,#9a8f74), add color-scheme:dark on .calc, and add surface-aware :focus-visible outlines.
+
+########## 12-hero-impact.md
+TOP 3 ACTIONS (RANKED)
+1. Fix first-fold framing & portrait delivery: add width="798" height="1153", fetchpriority="high", and a <link rel="preload"> for the portrait (plus compress assets/buffett-portrait.jpg from 343 KB down to <70 KB WebP/JPEG), remove double .hero/.wrap horizontal padding, turn mobile nav into a single horizontal strip, and cap mobile portrait size so name, dates, epitaph, and candle fit above the fold on both phones and 720p laptops.
+2. Rebuild the candle as a centered, room-warming ritual: replace the misaligned 3px stick and .16-opacity ghost flame with a centered 14px wax pillar inside an inline horizontal vigil bar, disable/settle the button after lighting with ARIA feedback and reduced-motion support, and illuminate the hero backdrop with a warm radial glow when lit.
+3. Restructure hero hierarchy & fix the duplicated epitaph: place "The Oracle of Omaha · Aug 30, 1930 – Dec 1, 2026" directly beneath <h1>Warren Buffett</h1>, replace the verbose Wikimedia caption under the portrait with quiet location text, and write a dedicated memorial epitaph so the tree-planting quote in #quotes is no longer duplicated.
+
+########## 13-candle-ux.md
+SCORE & TOP 3 ACTIONS
+================================================================
+
+SCORE: 4/10
+
+TOP 3 ACTIONS (RANKED):
+1. Fix the candle geometry, ignition choreography, and dead post-click button (C1 + C2 + C3 + C4): center the flame over a proper wick/pillar/dish, delay the flicker animation so ignition blooms smoothly, guard with prefers-reduced-motion, add aria-pressed/aria-live, and turn the lit button into a smooth jump to the guestbook with an Extinguish option.
+2. Elevate the click into the page's signature moment with "Warm the Room" ambient lighting (S1) and safe, timestamped localStorage persistence (C5) so lighting the candle illuminates the portrait and hero while never risking a script crash when storage is restricted.
+3. Unlock shareability end-to-end (C6 + S2): fix og:image to the full absolute HTTPS URL with dimensions and twitter:card, and add a clean "Share this tribute" action (Web Share API + clipboard fallback) right beside the lit candle.
+
+########## 14-guestbook-ux.md
+TOP 3 ACTIONS RANKED:
+1. Fix the trust/empty-state mismatch and guard all localStorage reads/writes with try/catch, type validation, and visible status/error feedback (and link rememberingwarren@brka.com properly).
+2. Fix entry presentation & input UX: add accessible <label> elements, live 0/60 and 0/600 counters, min-width:0 + overflow-wrap:anywhere + newline collapsing, dignified date formatting with <time>, DOM rendering via textContent, and a per-entry Remove button.
+3. Fix WCAG AA contrast on .guest button and .entry .nm (darken #a8852f to #7a5e1a), add :focus-visible rings, and if you ever connect a shared backend, gate submissions behind Turnstile, URL filtering, and a pre-publish moderation queue.
+
+########## 15-calculator-ux.md
+TOP 3 ACTIONS (RANKED):
+1. Fix the Berkshire comparison logic and static HTML math error: correct $2,375,704 to $2,315,131 in HTML, separate the rate benchmark from a real time-delay comparison ("Wait 10 years -> $67,275" vs "Add 10 years"), and clarify the $100 / 60-year ($5.36M vs $6.09M) discrepancy with the bar chart above.
+2. Overhaul slider steps, mobile touch targets, and number overflow: replace the 999-step linear amount slider with a curated 18-stop scale, add 0.1% rate resolution (or a 19.9% preset), style 24px slider thumbs with >=36–44px hit area, reduce mobile padding on .calc, add tabular-nums and smart $10M+/$1B+ formatting, and wire <label for>/<output for>/aria-live="polite".
+3. Add the live inline SVG "Snowball Curve" + scenario preset chips + principal-vs-compounding breakdown so the calculator visually delivers the educational punch promised by the section.
+
+########## 16-timeline-design.md
+TOP 3 ACTIONS (RANKED)
+======================================================================
+
+1. Refactor the timeline into a semantic 2-column split-rail chronology (<ol class="timeline"> + <time> + 4 era chapters) whose per-item spine segments stop cleanly at a final gold medallion on Dec 1, 2026.
+2. Fix year typography, contrast, and navigation offset: add lining/tabular numerals and line-height:1.2 on .tl-year, introduce --gold-ink:#84651c for WCAG AA compliance, normalize entry 14's primary rail label to 2026 with a Dec 1 sub-label, tighten mobile padding via @media(max-width:640px), and replace style="padding-top:20px" with section[id]{scroll-margin-top:68px}.
+3. Add a dignified scroll-lit "thread of time" (.is-passed gold nodes/segments) while fixing .reveal pre-trigger lag, @media(prefers-reduced-motion:reduce), and @media print visibility, paired with Person JSON-LD for biographical SEO.
+
+########## 17-content-accuracy.md
+TOP 3 ACTIONS (Ranked):
+1. Fix the Compounding section math & mismatch: Align both bars to the exact same period (either 1964-2024: $5,502,384 vs. $39,154, or both updated to end-2025 with S&P 500 total return), add "with dividends included," fix the 4%-vs-0.64% bar scale distortion, and correct the static calculator figure ($2,315,131) and contradictory copy.
+2. Correct the historical and letter factual errors: Remove the fake viral quote ("make money while you sleep"), change "eulogy-in-advance" on the 2023 letter (published Feb 2024 after Munger's Nov 2023 death) to "posthumous tribute," and reverse the inaccurate Cities Service Preferred lesson (he sold early at $40 and missed the surge past $200).
+3. Clean up attributions, dates, and post-2026 verification: Add Melinda Gates to the 2010 Giving Pledge, fix the 1930 Howard Buffett anachronism, 1988 vs. 1994 Coca-Cola cost basis, 1985 Cherry Coke timeline, Graham's voting/weighing machine credit, and independently verify the Sept/Dec 2026 succession/death details and rememberingwarren@brka.com against Berkshire Hathaway's official berkshirehathaway.com release.
+
+########## 18-content-tone.md
+TOP 3 ACTIONS RANKED:
+1. Remove the hustle-culture quote ("make money while you sleep, you will work until you die") from #quotes and eliminate the three-way repetition of the tree/shade quote across the hero, #quotes, and footer.
+2. Clean up the .farewell section by removing corporate succession chatter and the ungrammatical clause from <p class="who">, linking and labeling Berkshire Hathaway's official condolence email clearly, and adding respectful mention of his immediate family.
+3. Rewrite the #compound calculator and #guestbook copy so the calculator reads as a dignified reflection on patience (fixing the false "not the rate" JS line) rather than a fintech widget, and the guestbook honestly presents itself as a private browser keepsake rather than a shared public wall.
+
+########## 19-copy-editing.md
+TOP 3 ACTIONS (RANKED)
+============================================================
+
+1. Fix the glaring grammar, idiom, and logic errors first: replace "born and passed", "leaving, in his own words, with the company", "from 1964–2024", "eulogy-in-advance", "untouched by wealth", "commit ... to society", "Berkshire remains with ... and a culture", "priced by how prosperous he felt", "ever awards an A+", and the self-contradicting calculator note ("for the same period ... the gap is not the rate. It's the decades.").
+2. Eliminate the four repeated quotes across Hero / Timeline / Lessons / Quotes / Footer, and standardize parallelism in the six Lesson headings, the six Stat labels, and the 1942–2016 Timeline verbs.
+3. Do a typographic and headline polish pass: replace straight apostrophes with curly ’ to match curly double quotes, unify date-range dashes and Oxford commas, and sharpen the weaker headlines ("The Legend, Quantified", "Quotes That Will Outlive Us All", "A Day in His Life").
+
+########## 20-navigation-ux.md
+TOP 3 ACTIONS (RANKED)
+1. Fix sticky-nav anchor collisions and mobile nav bloat: add scroll-padding-top:68px on html, move id="top" to <body>, remove style="padding-top:20px" on #life, and convert mobile <nav> into a collapsible drawer (or single-row compact bar) so anchored headings are never hidden behind the header.
+2. Complete section IDs, document outline, and visual rhythm: add IDs to #announcement, #numbers, #daily-life, and #charlie; add an <h2> .sec-head inside .friend; move #quotes onto --paper-2 to eliminate the 168px blank beige gap; and add <main>, skip-link, and :focus-visible styles.
+3. Add Back-to-Top navigation and complete the footer: add a scroll-triggered floating ↑ button and a structured footer containing section links, ↑ Back to top, linked CC BY 2.0 / Berkshire archive attributions, a clickable rememberingwarren@brka.com link, and a clear browser-localStorage + non-affiliation note (activating the currently unused footer a CSS rule).
+
+########## 21-credibility.md
+TOP 3 ACTIONS RANKED:
+1. Fix the factual, math, and attribution errors in index.html: reconcile $6,088,896 vs. $5,502,384 (5,502,284%) in #compound, fix static #calcNote ($2,375,704 -> $2,315,131), fix the 2023 letter description ("eulogy-in-advance" -> posthumous February 2024 tribute), remove or officially verify rememberingwarren@brka.com, and replace the apocryphal "make money while you sleep" quote with a primary-sourced Buffett quote.
+2. Add verifiable outbound citations and legal license links: hyperlink the CC BY 2.0 deed + Wikimedia Commons source file (noting sepia/crop modification), hyperlink the official berkshirehathaway.com news/archive pages and cited news obituaries, and add quote-level source/year citations.
+3. Harden reader & crawler trust signals: wrap localStorage in try/catch and reword the misleading "guestbook is still empty — be the first" prompt to reflect private browser storage, convert og:image to an absolute URL with canonical link, and add ProfilePage/Person JSON-LD with authoritative sameAs links.
+
+########## 22-image-treatment.md
+TOP 3 ACTIONS (RANKED):
+1. Fix the hero <picture>/<img> pipeline: add explicit width="798" height="1153" + height:auto (eliminating mobile CLS), add fetchpriority="high" decoding="async" (never loading="lazy" on the hero LCP), and serve 300w/600w/798w WebP srcset variants to cut image weight from 343 KB to ~25 KB.
+2. Replace the relative, portrait-cropped og:image tag with an absolute HTTPS URL pointing to a dedicated 1200x630 landscape social preview card, complete with og:image:width, og:image:height, og:image:alt, and twitter:card="summary_large_image".
+3. Upgrade the visual treatment and storytelling: refine the portrait's sepia/vignette CSS (plus the :has(.candle-zone.lit) candlelight rim-glow), mute the 4 full-color OS emojis in "A Day in His Life", and add 1–2 lazy-loaded archival WebP photos below the fold (starting with Buffett & Charlie Munger).
+
+########## 23-effects-motion.md
+## TOP 3 Actions (Ranked)
+
+1. **Add `@media (prefers-reduced-motion: reduce)` and gate `.reveal` behind `.js` + `@media print`** — fixes the primary accessibility violation and guarantees the memorial never renders blank without JS or when printed.
+2. **Rebuild the candle flame and lighting ritual** — wrap `.flame` and `.candle-stick` in a centered `.candle-figure`, anchor `transform-origin` at the wick, replace the 2-step metronome with a dual-layer organic flame + breathing halo + subtle hero warm glow, and remove `transition: all`.
+3. **Refactor the compounding bar animation to GPU-composited `scaleX()` observed on `.bars` (plus `tabular-nums` on the calculator)** — eliminates the fragile zero-width `IntersectionObserver` trigger, stops layout thrashing, choreographs the S&P 500 vs. Berkshire reveal, and removes live-scrubbing numeric jitter.
+
+########## 24-effects-wow.md
+SCORE & RANKED TOP 3 ACTIONS
+======================================================================
+
+SCORE: 5/10
+
+TOP 3 ACTIONS (RANKED BY IMPACT):
+1. Implement Signature Effect 1 ("Lighting the Vigil") + fix the crooked desktop candle alignment and unguarded localStorage crash — this fixes two real bugs while turning the hero's first interactive moment into an unforgettable, dignified emotional centerpiece.
+2. Implement Signature Effect 3 ("Keepsake Tribute Card" client-side PNG generator) on quotes and guestbook entries — turns an isolated localStorage guestbook and static quote list into organic, frame-worthy social shares back to the memorial with zero backend.
+3. Implement Signature Effect 2 ("The Snowball Curve" interactive self-drawing SVG chart with Linear/Log toggle) + add @media (prefers-reduced-motion: reduce) — corrects the misleading 4% vs. 0.64% bar ratio and gives visitors a tactile, memorable experience of Buffett's 60-year compounding thesis.
+
+########## 25-effects-candle.md
+## TOP 3 ACTIONS (Ranked)
+
+1. **Implement the Sound-Free Candlelight Ceremony (fixed geometry + multi-layer flame + ambient hero/portrait glow + safe `localStorage`).** Immediately resolves all visual alignment, ghost-flame, flicker-pivot, reduced-motion, accessibility, and storage-crash bugs while transforming the hero into a genuinely moving silent ritual.
+2. **Add Sparse, Viewport-Gated Rising Embers (`<canvas>` capped at 12 particles).** Gives the flame organic life and tactile reward on ignition and quiet revisit clicks without breaking solemnity or draining CPU/battery.
+3. **Upgrade `wb_candle` Persistence to Support Anniversary Relighting (Aug 30, Nov 28, Dec 1) + an Honest Static Vigil Shelf.** Turns a one-time click into an annual memorial tradition and anchors the visitor’s candle alongside real milestones from Buffett’s 96-year life without faking a global counter.
+
+########## 26-effects-chart.md
+## SCORE & TOP 3 ACTIONS
+
+**SCORE: 5/10**
+
+**TOP 3 ACTIONS (Ranked):**
+1. **Replace the 2 distorted bars (`data-w="4"` vs true `0.64%`) with a draw-on 1964–2024/25 SVG line chart featuring a Linear/Log scale toggle, synced animated counters, and aligned date cutoffs** — eliminates both the 6.2× visual exaggeration and the 2024-vs-2025 S&P data mismatch while turning the centerpiece section into a genuine "aha" visualization of compounding.
+2. **Add a live year-by-year SVG "snowball" area chart + Principal/Compounding split + "Wait 10 Years" ghost curve inside `.calc`** — transforms the slider box from two lines of text into an interactive proof of Buffett's philosophy, while fixing the inverted `"not the rate"` copy and `$2,375,704` vs. `$2,315,155` static mismatch.
+3. **Fix technical polish & accessibility across all numeric animations:** observe `.bars`/chart containers instead of 0px `.fill` elements, bind `<label for>` + `<output for>` + `aria-live="polite"`, add `font-variant-numeric: tabular-nums lining-nums`, add compact `$B/$M` formatting so mobile never overflows at `$5.63B`, and wrap all chart/counter animations in `@media (prefers-reduced-motion: reduce)`.
+
+########## 27-dark-sections.md
+TOP 3 ACTIONS (RANKED)
+1. Unify dark-section tokens & contrast: switch dark kickers, rules, buttons, hover borders, and range accents from muddy `--gold` (`#a8852f`) to `--gold-soft` (`#c9a959`), elevate `.calc`/`.lcard` to `--dark-2` (`#1b1712`), raise the S&P 500 bar from 1.63:1 (`#4c4636`) to >=4:1 (`#7c7361`–`#a69c86` on `#1c1812`), add `color-scheme: dark` + dark range tracks, and bump dark-section body weight from `300` to `400`.
+2. Fix the hero's visual craft bugs: center `.flame` over `.candle-stick` on desktop with a proper unlit wick state, replace the single wide `box-shadow` with layered anti-banding glow + subtle hero candlelit radiance when lit, and replace `.portrait img`'s layout-overlapping `outline` with a padded framed mat.
+3. Refine dark/light rhythm & interactive polish: add subtle radial lighting + fading gold hairline dividers to `.hero`, `.compound`, and `.letters`, step `footer` deeper to `#0b0906`, add `:focus-visible` gold rings and `scroll-margin-top: 58px`, and give `.letters a.lcard` a tasteful hover lift with an external `↗` cue.
+
+########## 28-print-share.md
+TOP 3 ACTIONS (RANKED):
+1. **Add a full `@media print` obituary keepsake stylesheet + `beforeprint` JS hook** — Fixes the severe confirmed bugs where unscrolled `.reveal` sections print invisible (`opacity: 0`), dark sections turn into unreadable light-on-white text, interactive sliders/forms print uselessly, and external letter URLs vanish.
+2. **Fix social preview metadata & ship a dedicated `1200x630` (<150 KB) `assets/og-card.jpg`** — Replace the relative `og:image`, add absolute `og:url`, `<link rel="canonical">`, `og:image:width/height/alt`, and full `twitter:*` tags so links shared on X, LinkedIn, Facebook, iMessage, Slack, and WhatsApp actually display a properly framed portrait preview.
+3. **Add an understated Share, Copy Link, and Print Keepsake bar (plus per-quote copy)** — Uses `navigator.share()` with graceful clipboard/X/LinkedIn fallbacks and `window.print()`, fitting the solemn gold-and-charcoal aesthetic while making the tribute effortless to pass along and archive.
+
+########## 29-security-privacy.md
+TOP 3 ACTIONS (RANKED)
+1. Wrap all localStorage reads/writes in try/catch with in-memory fallback so strict privacy browsers do not crash the entire inline script on startup.
+2. Replace guestbook innerHTML + unvalidated JSON.parse() with schema validation and document.createElement / textContent to eliminate DOM-XSS risk and handle corrupted or cross-repo localStorage data safely.
+3. Self-host Playfair Display and Be Vietnam Pro WOFF2 fonts (removing Google Fonts requests) and add <meta name="referrer" content="no-referrer">, rel="noopener noreferrer", and a strict <meta> CSP for zero third-party data leakage.
+
+########## 30-js-robustness.md
+TOP 3 ACTIONS (RANKED):
+1. Guard all `localStorage` calls with a `try/catch` + in-memory fallback adapter and isolate each JS module so private/blocked-storage browsers never abort the script and break the bars, calculator, and guestbook.
+2. Scope `.reveal { opacity: 0 }` and `.fill { width: 0 }` behind a `<head>` `.js` class (plus `prefers-reduced-motion`, `beforeprint`, and `<noscript>` fallbacks) so non-JS visitors, print users, and crawlers never get a blank page.
+3. Validate guestbook JSON shape (`Array.isArray` + per-item string checks) and switch `render()` to DOM `textContent` construction, while fixing the IntersectionObserver (`isIntersecting` check, observing `.track` instead of 0-width `.fill`, lower threshold) and slider clamping/copy edge cases.
+
+########## 31-html-quality.md
+TOP 3 ACTIONS (RANKED):
+1. Fix the two HTML5 spec defects: replace the unencoded emoji SVG `data:` favicon with a properly percent-encoded vector SVG URI (`type="image/svg+xml"`), and decouple `<label>` from `<output>` in the compound calculator (plus add `<label for>` + `name` to the guestbook form) so every form control is validly labeled.
+2. Complete and fix `<head>` SEO metadata: make `og:image` an absolute `https://` URL with dimensions/alt, add `<link rel="canonical">`, `og:url`, Twitter Card tags, `theme-color`, shortened `<title>`/`description`, and the `WebPage`+`Person` JSON-LD block (paired with `robots.txt` and `sitemap.xml`).
+3. Clean up document landmarks, wrappers, and attributes: wrap primary content in `<main>`, fix the headingless `.farewell` section and skipped `<h2>` in `.friend`, add `width="798" height="1153" fetchpriority="high"` to the hero `<img>`, remove the inline `style="padding-top:20px"` on `#life`, and collapse the 7 leftover `<div class="en">` wrappers and 8 empty `<div class="rule"></div>` elements into semantic `<blockquote>` tags and `.sec-head::after`.
+
+########## 32-css-quality.md
+SCORE & TOP 3 ACTIONS
+======================================================================
+
+SCORE: 6/10
+
+TOP 3 ACTIONS (Ranked by Impact):
+1. Fix the confirmed CSS layout, overflow, and accessibility bugs first: change the reset to `*, *::before, *::after { box-sizing: border-box }` (fixing the 2px off-center timeline dots), add `scroll-padding-top` for the sticky navbar, wrap grid tracks in `min(300px, 100%)` to stop `<348px` overflow, center `.hero .epitaph` at `<=820px`, add `overflow-wrap: anywhere` to guestbook text, and add `:focus-visible`, `@media (prefers-reduced-motion: reduce)`, and `@media print`.
+2. Complete and enforce the design-token and band-theming system: collapse the 12 drifted dark-theme hex codes, unused `--dark-2`, and 15 repeated `"Playfair Display"` font declarations into semantic `:root` tokens (including a unified `rem` type scale), replace duplicated dark/tinted/card rules with `.band-dark`, `.band-tinted`, and `.surface-*` classes, and delete dead/redundant rules (`.serif`, `.guest .sec-head p`, `outline-offset:0`, and inline `style="padding-top:20px"`).
+3. Restructure the single-file stylesheet for long-term maintainability: wrap styles in `@layer reset, tokens, base, layout, components, utilities`, flatten specificity (replace `#candleBtn`/`#candleMsg`, `.letters a.lcard`, and bare `nav`/`section`/`footer` selectors with flat class selectors), replace `transition: all` with explicit properties, consolidate the fragmented media queries, and layer in tasteful pure-CSS polish (`tabular-nums`, `text-wrap: balance`, and the warm ambient candlelight hero glow).
+
+########## 33-engagement.md
+SCORE & TOP 3 ACTIONS
+======================================================================
+
+SCORE: 6/10
+
+TOP 3 ACTIONS (RANKED BY ENGAGEMENT & SHAREABILITY IMPACT):
+1. Fix social share previews & add native share hooks everywhere: make og:image an absolute URL (ideally a dedicated 1200x630 assets/og-card.jpg), add og:url/canonical/twitter:* tags, link rememberingwarren@brka.com, and add Web Share API + Copy Link controls after the candle, on quotes, after guestbook submission, and in the footer.
+2. Fix the broken interactive foundations & credibility slips: wrap all localStorage calls in try/catch (preventing full-script failure in restricted browsers), fix the desktop candle wick alignment and dead post-lit click state, fix the calculator's self-contradictory "not the rate, it's the decades" copy + static fallback + mismatched S&P timeframe, and replace the 3 duplicate quotes and 1 misattributed quote.
+3. Rework the guestbook funnel so visitors actually sign: move #guestbook above the outbound #letters PDF links, resolve the "empty room" contradiction (with either a lightweight real counter/guestbook backend or curated attributed tributes + one-click shareable keepsake card & mailto:rememberingwarren@brka.com bridge), and add scroll-margin-top + single-row mobile nav scrolling so getting there feels effortless.
+
+########## 34-ia-flow.md
+TOP 3 ACTIONS (RANKED)
+
+1. Reorder the page into the 4-Act arc (Hero/Farewell -> Life + Day in His Life -> Compounding + Lessons + Letters + Quotes -> Warren & Charlie -> Guestbook -> Footer), eliminating both tonal whiplash transitions (death -> calculator and Charlie reunion -> stock slogans), removing the outbound PDF leak before the guestbook, and restoring clean background alternation across all 11 bands.
+2. Fix the structural outline and navigation landmarks: wrap content in `<main>`, add `scroll-margin-top` to `section[id]`, fold Stats cleanly into `#life` (removing `style="padding-top:20px"`), add `<h2 class="sr-only">` to `.farewell`, and promote `.friend` to `<section class="friend" id="charlie">` with a proper `.sec-head` + `<h2>` so "Warren & Charlie" is no longer nested under "A Day in His Life".
+3. Deduplicate `#quotes` and `#lessons` (remove the repeated tree/shade, reputation, invest-in-yourself, and 500-pages overlaps; replace Quote #7 with a genuine life/legacy quote that bridges into `#charlie`) and unify the participatory finale by syncing the candle state and adding a clickable `mailto:rememberingwarren@brka.com` link inside `#guestbook`.
+
+########## 35-quotes-craft.md
+SCORE & TOP 3 ACTIONS
+======================================================================
+
+SCORE: 4/10
+
+TOP 3 ACTIONS (RANKED):
+1. Remove the apocryphal closing quote ("make money while you sleep") and eliminate the 3 verbatim cross-page duplicates (#4, #5, #6), replacing them with a verified 7-quote biographical arc that includes Buffett’s wit (2001), integrity (1991), philanthropy (2010), and his signature life-and-love closing quote (2001 UGA talk).
+2. Add primary-source `<figcaption><cite>` attributions to every quote — restoring Buffett’s explicit credit to Ben Graham in the 2008 letter and exact 1986 letter wording — while migrating `<div class="quote"><div class="en">` to semantic `<figure><blockquote><figcaption>` markup (plus `Quotation` JSON-LD for SEO).
+3. Keep the stacked layout (do not use a carousel), fix the typography/CSS defects (curly apostrophes, explicit `font-weight: 500`, `text-wrap: balance`, silent hairline divider, zeroed `:last-child` margin), and elevate the experience with a featured closing epigraph card, reduced-motion-safe scroll spotlight, and discreet copy-with-attribution buttons.
+
+########## 36-letters-section.md
+**TOP 3 actions, ranked**
+1. Fix the 2023 text ("eulogy-in-advance" → "Opens with his tribute to Charlie Munger…") and the Nov 2025 text ("giving it all away" → "going quiet…"). Then curl-check news/nov1025.pdf and look for a Thanksgiving 2026 letter.
+2. Fix the grid: 6 cards (add 1989 and 2014) with `minmax(260px,1fr)` for a clean 3×2. At minimum, change to `minmax(200px,1fr)` so the four cards share one row. Add the "Browse every letter" link.
+3. Accessibility and the effect: add `:focus-visible`, the format labels and the sr-only new-tab/PDF hints. Then add the lift-and-gold-line hover, which respects reduced-motion settings.
+
+########## 37-day-in-life.md
+## TOP 3 actions, ranked
+
+1. **Fix the facts (C1, C4, C5, C7, C8):** correct the 500-pages quote, delete "over 50 years … Cherry Coke", rewrite the breakfast card with the HBO price trio, rename the bridge heading, and replace the bridge quote and the Bon Jovi/Gates claim with documented versions.
+2. **Replace the emoji with gold line icons (C6, C9):** at minimum add `aria-hidden="true"` and drop 🍔.
+3. **Add `id="day"` and the "Warren Buffett's Daily Routine" kicker (C10, S1),** then tone down Lesson VI's "500 pages a day to the end of his life" (C2).
+
+########## 38-verdict-design.md
+**Top 3 actions, ranked:**
+
+1. Make the mobile nav a single scrolling row and add `[id]{scroll-margin-top:64px}`.
+2. Make the compounding chart honest: S&P bar at 0.64–0.71%, the same period for both bars, the corrected calculator caption and fallback value.
+3. Fix the mood and readability slips: replace the emoji with gold line icons, darken gold text to `#7d6220` for contrast, add the no-JS and reduced-motion fallback for `.reveal`, and remove the repeated or doubtful quotes.
+
+########## 39-verdict-overall.md
+**TOP 3 ACTIONS, ranked:**
+1. Add the social and SEO block: absolute `og:image` plus a 1200×630 card, canonical, twitter:card, JSON-LD, robots.txt and sitemap.xml.
+2. Fix the Berkshire figures so both bars use the same period ($5,502,384 vs $39,154, 1964–2024), and add "not to scale". Wrap `localStorage` in try/catch in the same pass.
+3. Verify or remove the unsourced quote-marked lines and the "eighth wonder" claim, then link the primary sources and the CC BY attribution.
+
+########## 40-future-maintenance.md
+**TOP 3 ACTIONS (ranked)**
+1. Add a maintenance layer. That means a `README` with a yearly checklist (Feb letter and figures, May meeting, Aug 30, Dec 1), a visible "Facts last verified" date in the footer, `data-asof` markers and a comment listing every duplicated fact. Put the 19.9% rate and the years in one JS constant.
+2. Protect the links and discoverability. Use an absolute `og:image` with `canonical` and `og:url`. Add `robots.txt`, `sitemap.xml` and JSON-LD with the exact dates. Add the full letters-archive fallback link. Set up a monthly lychee link-check workflow and a Wayback save.
+3. Add anniversary awareness (Aug 30, Dec 1, early May) as a gentle banner with the candle pre-lit, and make the page degrade safely: a `<noscript>` or `html.js` gate for `.reveal` and `.fill`, versioned localStorage keys, and self-hosted fonts.
+

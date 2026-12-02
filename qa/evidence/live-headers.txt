@@ -1,0 +1,26 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+X-Fastly-Request-ID: dc3f0461f21e9a77b26371f8041afdbd69163228
+Vary: Accept-Encoding
+Server: GitHub.com
+Content-Type: text/html; charset=utf-8
+Last-Modified: Wed, 02 Dec 2026 06:01:10 GMT
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "6b0fb426-7dd1"
+expires: Wed, 02 Dec 2026 06:11:30 GMT
+Cache-Control: max-age=600
+x-proxy-cache: MISS
+X-GitHub-Request-Id: A028:14A331:2F511:48204:6B0FB439
+x-github-edge-region: westus2
+Accept-Ranges: bytes
+Date: Wed, 02 Dec 2026 06:02:46 GMT
+Via: 1.1 varnish
+Age: 76
+X-Served-By: cache-bfi-krnt7300083-BFI
+X-Cache: HIT
+X-Cache-Hits: 1
+X-Timer: S1796191367.861537,VS0,VE8
+Content-Length: 32209
+
