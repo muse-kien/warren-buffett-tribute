@@ -1,26 +1,27 @@
-# Tri ân Warren Buffett (1930–2026)
+# Warren Buffett (1930–2026) — A Memorial Tribute
 
-Trang tưởng niệm **Warren Edward Buffett** — "The Oracle of Omaha" — nhà đầu tư vĩ đại nhất mọi thời đại, người dẫn dắt Berkshire Hathaway suốt 60 năm, qua đời ngày 1/12/2026 ở tuổi 96.
+A memorial tribute to **Warren Edward Buffett** — the "Oracle of Omaha" — the greatest investor of all time, who led Berkshire Hathaway for 60 years and passed away on December 1, 2026, at the age of 96.
 
-🔗 **Xem trực tuyến:** https://muse-kien.github.io/warren-buffett-tribute/
+🔗 **Live site:** https://muse-kien.github.io/warren-buffett-tribute/
 
-## Nội dung trang
+## What's on the page
 
-- **Hero tưởng niệm** — thắp nến tưởng niệm (lưu lại cho mỗi khách ghé thăm)
-- **Lời tiễn biệt** từ thông cáo của Berkshire Hathaway (Reuters / CNN / WSJ)
-- **Huyền thoại bằng số liệu** — 96 năm cuộc đời, 60 năm Berkshire, $72 tỷ+ đã cho đi, căn nhà $31.500 ở suốt 68 năm
-- **Dòng thời gian 14 mốc** — 1930 → 1/12/2026
-- **Biểu đồ lãi kép** — 100 USD năm 1965 → $6.088.896 năm 2025 (Berkshire) so với S&P 500, theo Báo cáo thường niên Berkshire Hathaway
-- **Sáu bài học đầu tư để đời** và mục tưởng nhớ tình bạn Warren & Charlie Munger
-- **Bảy câu nói bất hủ** song ngữ Anh – Việt
-- **Sổ lưu niệm** — khách ghé thăm viết lời tri ân (lưu trên trình duyệt)
+- **Memorial hero** — his real portrait (Omaha, 2010), with a candle you can light in his memory (it stays lit for returning visitors)
+- **The farewell** — Berkshire Hathaway's official statement (Reuters / CNN / WSJ)
+- **A life in numbers** — 96 years, 60 years at Berkshire, $72B+ given away, the $31,500 house he lived in for 68 years
+- **A 14-milestone timeline** — 1930 → December 1, 2026
+- **The power of compounding** — $100 in 1965 → $6,088,896 by 2025 (Berkshire) vs. the S&P 500, per Berkshire's annual reports — plus an **interactive compound-interest calculator** with sliders
+- **Six lessons for a lifetime**, a look at **a day in his life** (500 pages a day, the $3.17 breakfast, bridge, the ukulele), and a tribute to **Warren & Charlie**
+- **Seven immortal quotes**
+- **Read His Letters** — direct links to Berkshire Hathaway's official archive (1977, 2023, 2024, and his November 2025 farewell letter)
+- **Memorial guestbook** — visitors leave a tribute (saved in the browser)
 
-## Công nghệ
+## Tech
 
-Một file `index.html` tĩnh duy nhất (HTML/CSS/JS thuần, không build step), host bằng GitHub Pages. Font: Playfair Display + Be Vietnam Pro.
+A single static `index.html` (vanilla HTML/CSS/JS, no build step) plus one portrait image, hosted on GitHub Pages. Fonts: Playfair Display + Be Vietnam Pro.
 
-## Nguồn
+## Sources
 
-Reuters, CNN, Wall Street Journal, Forbes, Encyclopaedia Britannica, Visual Capitalist, Berkshire Hathaway Annual Reports.
+Reuters, CNN, The Wall Street Journal, Forbes, Encyclopaedia Britannica, Visual Capitalist, Berkshire Hathaway Annual Reports. Portrait: Aaron Friedman via Wikimedia Commons (CC BY 2.0).
 
-*Trang phi thương mại, do một người hâm mộ dựng để tri ân. Rest in peace, Mr. Buffett.*
+*A non-commercial tribute, built by an admirer. Rest in peace, Mr. Buffett.*
